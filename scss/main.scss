@@ -1,0 +1,174 @@
+@use "variables" as v;
+
+html{
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+body{
+    background-color: v.$Transparent-white;
+}
+main{
+    padding: 5rem 2rem;
+    @media (min-width:700px) {
+        display: flex; 
+        max-width: 1000px; 
+        margin: 10rem auto;  
+    }
+}
+.sedanContainer{
+    background-color: v.$Gold-500;
+    padding: 3rem 2rem;
+    border-radius: 1rem 1rem 0 0 ;
+    height: 20rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    @media (min-width:700px) {
+        height: 20rem;
+        border-radius: 1rem 0 0 1rem;   
+    }
+    
+
+    &__imagen{
+        width: 5rem;
+        height: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    &__title{
+        font-family: v.$Paragraph-family;
+        font-weight: v.$Paragraph-weigth;
+        font-size: 2rem;
+        color: v.$Transparent-white;
+        margin: 1rem 0;
+       
+    }
+    &__information{
+        font-family: v.$Font-family;
+        font-size: 1rem;
+        color: v.$Transparent-white;
+        line-height: 1.5rem;
+    }
+    &__boton{
+        display: block;
+        width: 50%;
+        background-color: white;
+        border-radius: 6rem;
+        font-size: 1rem;
+        color: v.$Gold-500;
+        border: none;
+        padding: 0.8rem;
+        margin-top: 1rem;
+         &:hover{
+            background-color: transparent;
+            color: v.$Transparent-white;
+            border: 1px solid v.$Transparent-white;
+        }
+
+    }
+}
+
+.suvContainer{
+    background-color: v.$Cyan-800;
+    padding: 3rem 2rem;
+    height: 20rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+     @media (min-width:700px) {
+        height: 20rem;
+        border-radius: 0;   
+    }
+
+    &__imagen{
+        width: 5rem;
+        height: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    &__title{
+        font-family: v.$Paragraph-family;
+        font-weight: v.$Paragraph-weigth;
+        font-size: 2rem;
+        color: v.$Transparent-white;
+        margin: 1rem 0;
+       
+    }
+    &__information{
+        font-family: v.$Font-family;
+        font-size: 1rem;
+        color: v.$Transparent-white;
+         line-height: 1.5rem;
+    }
+    &__boton{
+        display: block;
+        width: 50%;
+        background-color: white;
+        border-radius: 6rem;
+        font-size: 1rem;
+        color: v.$Cyan-800;
+        border: none;
+        padding: 0.8rem;
+        margin-top: 1rem;
+         &:hover{
+            background-color: transparent;
+            color: v.$Transparent-white;
+            border: 1px solid v.$Transparent-white;
+        }
+    }
+     
+}
+
+.luxuryContainer{
+    background-color: v.$Green-950;
+    padding: 3rem 2rem;
+    border-radius: 0 0 1rem 1rem;
+    height: 20rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+     @media (min-width:700px) {
+        height: 20rem;
+        border-radius: 0 1rem 1rem 0; 
+        justify-content: center;    
+    }
+
+    &__imagen{
+        width: 5rem;
+        height: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    &__title{
+        font-family: v.$Paragraph-family;
+        font-weight: v.$Paragraph-weigth;
+        font-size: 2rem;
+        color: v.$Transparent-white;
+        margin: 1rem 0;
+       
+    }
+    &__information{
+        font-family: v.$Font-family;
+        font-size: 1rem;
+        color: v.$Transparent-white;
+         line-height: 1.5rem;
+    }
+    &__boton{
+        display: block;
+        width: 50%;
+        background-color: white;
+        border-radius: 6rem;
+        font-size: 1rem;
+        color: v.$Green-950;
+        border: none;
+        padding: 0.8rem;
+        margin-top: 1rem;
+         &:hover{
+            background-color: transparent;
+            color: v.$Transparent-white;
+            border: 1px solid v.$Transparent-white;
+        }
+
+    }
+}
